@@ -84,7 +84,6 @@ Full-stack academic management web portal for Mutah University's IT Faculty with
 
 Deep Q-Network (DQN) reinforcement learning agent that dynamically controls intersection traffic signal phases across four approaches to reduce vehicle waiting time compared to fixed-timing signals.
 
-**Metrics:** `Accuracy: N/A (RL)` · `Cumulative Reward / Waiting Time: TBD`  
 `Python` `DQN` `MLP` `Reinforcement Learning` · [Repository ↗](https://github.com/skt-100/SMART_TL)
 
 ---
