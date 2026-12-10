@@ -64,7 +64,7 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
   </picture>
 </p>
 
-### Smart IT Faculty — Mutah University Portal
+### Smart IT Faculty
 
 Full-stack academic management web portal for Mutah University's IT Faculty with student and instructor portals, an AI chatbot, and automated email notifications.
 
