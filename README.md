@@ -68,6 +68,23 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 Full-stack academic management web portal for Mutah University's IT Faculty with student and instructor portals, an AI chatbot, and automated email notifications.
 
-`Python` `Flask` `MySQL` `JavaScript` · [Repository ↗](https://github.com/skt-100/Smart_University)
+`RAG` `Flask` `MySQL` `smtplib` · [Repository ↗](https://github.com/skt-100/Smart_University)
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Assets/smart-tl-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="Assets/smart-tl-light.png">
+    <img src="Assets/smart-tl-dark.png" width="100%" alt="SMART_TL" />
+  </picture>
+</p>
+
+### SMART_TL
+
+Deep Q-Network (DQN) reinforcement learning agent that dynamically controls intersection traffic signal phases across four approaches to reduce vehicle waiting time compared to fixed-timing signals.
+
+**Metrics:** `Accuracy: N/A (RL)` · `Cumulative Reward / Waiting Time: TBD`  
+`Python` `DQN` `MLP` `Reinforcement Learning` · [Repository ↗](https://github.com/skt-100/SMART_TL)
 
 ---
