@@ -80,7 +80,7 @@ Full-stack academic management web portal for Mutah University's IT Faculty with
   </picture>
 </p>
 
-### SMART_TL
+### SMART TL
 
 Deep Q-Network (DQN) reinforcement learning agent that dynamically controls intersection traffic signal phases across four approaches to reduce vehicle waiting time compared to fixed-timing signals.
 
