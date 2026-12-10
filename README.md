@@ -56,23 +56,23 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 ## Featured Projects
 
-### 01 · Project Name
+### Smart IT Faculty — Mutah University Portal
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.png">
-    <img src="assets/project-1-dark.png" width="100%" alt="Project 01 Name Banner" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/smart-it-portal-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/smart-it-portal-light.png">
+    <img src="assets/smart-it-portal-dark.png" width="100%" alt="Smart IT Faculty — Mutah University Portal" />
   </picture>
 </p>
 
-> Concise description of what the project does, the problem it solves, and the main outcome.
+> Full-stack academic management web portal for the Faculty of Information Technology at Mutah University with dedicated student and instructor portals, AI chatbot assistance, and automated email notifications.
 
-* **Metric 1:** Value or highlight
-* **Metric 2:** Value or highlight
-* **Metric 3:** Value or highlight
+* **Portals & Workflows:** Student & Instructor portals + standalone notification service (`port 5001`)
+* **Database Schema:** 11 MySQL tables (`students`, `instructors`, `courses`, `sections`, `enrollments`, `attendance`, `grades`, `registration_requests`, `private_notification`, `honor_board`, `student_records`)
+* **Notification Engine:** 4 update types (`Time`, `Room`, `Instructor`, `Day`) via Gmail SMTP with logs in `private_notification`
 
-**Stack:** `Python` `PyTorch` · [View Repository ↗](https://github.com/skt-100/project-1)
+**Stack:** `Python` `Flask` `MySQL 8` `HTML5` `CSS3` `JavaScript` · [View Repository ↗](https://github.com/skt-100/Smart_University)
 
 ---
 
