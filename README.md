@@ -4,10 +4,32 @@
 
 ### 👨‍💻 About Me
 
-I'm **Sofyan Tarawneh**, an AI & Data Science developer focused on building clean, reliable, and measurable systems. Influenced by **Arch Linux** and the Unix philosophy, I prefer simple, modular tools that do one thing well over unnecessary complexity.
+### About
 
-- 🔭 **Currently working on:** Applied Machine Learning, Reinforcement Learning, and Computer Vision projects.
-- ⚙️ **Core Focus:** Python, Data Pipelines, Model Optimization, and Linux-based workflows.
-- 🧠 **Engineering Mindset:** Simplicity over complexity, reproducible experiments, and clean architecture.
-- 📫 **Reach me:** [LinkedIn](رابط_حسابك) • [Email](mailto:بريدك@gmail.com)
+Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong interest in algorithms, Python, and clean software workflows. Influenced by the Unix philosophy, I enjoy solving problems step by step, building practical tools, and keeping systems simple and maintainable.
 
+#### Education
+
+| Degree | GPA | Details |
+| :--- | :--- | :--- |
+| **B.Sc. in Data Science & Artificial Intelligence** | `93.88%` **(Rank #1)** | Mutah University · Graduated June 2026 |
+
+#### Technical Skills
+
+| Focus | Primary | Details |
+| :--- | :--- | :--- |
+| **Problem Solving** | `Python` | Definition, Analysis, Design, Implementation, Testing |
+| **Operating System** | `Linux` | Bash shell, Git, Troubleshooting |
+| **Artificial Intelligence** | `Python` | Machine Learning, Deep Learning, NLP |
+| **Data Science** | `Python` | Data Cleaning, EDA, Statistical Modeling |
+| **Database** | `SQL` / `MySQL` | Creating, Analysis, Design, Testing & Administration |
+| **API Development** | `Python` / `REST` | Creation, Design, Integration, Testing & Documentation |
+| **Web Development** | `HTML` / `CSS` / `JS` | Creation, Design, Testing & Deployment |
+| **Typesetting** | `LaTeX` / `Markdown` | Research formatting, academic papers, rapid drafting |
+
+#### Languages
+
+| Language | Level | Details |
+| :--- | :--- | :--- |
+| **Arabic** | `Native` | Full fluency in spoken and written communication |
+| **English** | `Technical / Academic` | Reading documentation, papers, writing & technical communication |
