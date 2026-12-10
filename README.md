@@ -56,3 +56,23 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 ## Featured Projects
 
+### 01 · Project Name
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.png">
+    <img src="assets/project-1-dark.png" width="100%" alt="Project 01 Name Banner" />
+  </picture>
+</p>
+
+> Concise description of what the project does, the problem it solves, and the main outcome.
+
+* **Metric 1:** Value or highlight
+* **Metric 2:** Value or highlight
+* **Metric 3:** Value or highlight
+
+**Stack:** `Python` `PyTorch` · [View Repository ↗](https://github.com/skt-100/project-1)
+
+---
+
