@@ -39,13 +39,13 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 | Focus | Primary | Details |
 | :--- | :--- | :--- |
 | **Problem Solving** | [`Python` ↗](https://github.com/skt-100/leetcode-solutions) | Problem analysis, algorithm design, implementation, testing |
-| **Operating System** | [`Linux` ↗](https://github.com/skt-100/dotfiles) | Bash shell, Git, system administration & troubleshooting |
+| **Operating System** | `Linux` | Bash shell, Git, system administration & troubleshooting |
 | **Artificial Intelligence** | [`Python` ↗](https://github.com/skt-100/Smart_University) | Machine learning, deep learning, natural language processing |
-| **Data Science** | [`Python` ↗](https://github.com/skt-100/data-science-repo) | Data cleaning, exploratory data analysis, statistical modeling |
-| **Database** | [`SQL` / `MySQL` ↗](https://github.com/skt-100/Smart_University/tree/main/Src/DataBase) | Schema design, querying, testing & administration |
-| **API Development** | [`Python` / `REST` ↗](https://github.com/skt-100/Smart_University/tree/main/Src/API) | Design, implementation, integration, testing & documentation |
-| **Web Development** | [`HTML` / `CSS` / `JS` ↗](https://github.com/skt-100/Smart_University/tree/main/Src/Web) | Building, styling, testing & deploying web interfaces |
-| **Typesetting** | [`LaTeX` / `Markdown` ↗](https://github.com/skt-100/Smart_University/tree/main/Documentation) | Academic papers, technical reports & clean documentation |
+| **Data Science** | `Python` | Data cleaning, exploratory data analysis, statistical modeling |
+| **Database** | `SQL` / `MySQL` | Schema design, querying, testing & administration |
+| **API Development** | `Python` / `REST` | Design, implementation, integration, testing & documentation |
+| **Web Development** | `HTML` / `CSS` / `JS` | Building, styling, testing & deploying web interfaces |
+| **Typesetting** | `LaTeX` / `Markdown` | Academic papers, technical reports & clean documentation |
 
 #### Languages
 
