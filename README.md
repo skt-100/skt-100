@@ -2,6 +2,11 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Do+one+thing+and+do+it+well+(Unix+Philosophy);Keep+It+Simple%2C+Stupid+(KISS);Clean+code.+Measurable+models.+Arch+Linux." alt="Typing SVG" />
 </div>
 
+<!-- Banner -->
+<img src="./banner.png" alt="Sofyan Tarawneh - AI & Data Science Banner" width="100%" />
+
+<br />
+
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](رابط_حسابك)
