@@ -48,3 +48,10 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 | **Arabic** | `Native` | Full fluency in spoken and written communication |
 | **English** | `Technical / Academic` | Reading documentation, papers, writing & technical communication |
 
+## Featured Projects
+
+| Project | Overview | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **01 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `Python` `PyTorch` `Linux` | [Repo](https://github.com/skt-100/repo-1) · [Demo](https://...) |
+| **02 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `C++` `System Design` `Docker` | [Repo](https://github.com/skt-100/repo-2) |
+| **03 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `Python` `SQL` `ML` | [Repo](https://github.com/skt-100/repo-3) |
