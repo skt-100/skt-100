@@ -2,8 +2,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Do+one+thing+and+do+it+well+(Unix+Philosophy);Keep+It+Simple%2C+Stupid+(KISS);Clean+code.+Measurable+models.+Arch+Linux." alt="Typing SVG" />
 </div>
 
-### 👨‍💻 About Me
-
 ### About
 
 Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong interest in algorithms, Python, and clean software workflows. Influenced by the Unix philosophy, I enjoy solving problems step by step, building practical tools, and keeping systems simple and maintainable.
