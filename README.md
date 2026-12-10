@@ -30,16 +30,24 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 #### Technical Skills
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white" alt="LaTeX" />
+</p>
+
 | Focus | Primary | Details |
 | :--- | :--- | :--- |
-| **Problem Solving** | `Python` | Definition, Analysis, Design, Implementation, Testing |
-| **Operating System** | `Linux` | Bash shell, Git, Troubleshooting |
-| **Artificial Intelligence** | `Python` | Machine Learning, Deep Learning, NLP |
-| **Data Science** | `Python` | Data Cleaning, EDA, Statistical Modeling |
-| **Database** | `SQL` / `MySQL` | Creating, Analysis, Design, Testing & Administration |
-| **API Development** | `Python` / `REST` | Creation, Design, Integration, Testing & Documentation |
-| **Web Development** | `HTML` / `CSS` / `JS` | Creation, Design, Testing & Deployment |
-| **Typesetting** | `LaTeX` / `Markdown` | Research formatting, academic papers, rapid drafting |
+| **Problem Solving** | `Python` | Problem analysis, algorithm design, implementation, testing |
+| **Operating System** | `Linux` | Bash shell, Git, system administration & troubleshooting |
+| **Artificial Intelligence** | `Python` | Machine learning, deep learning, natural language processing |
+| **Data Science** | `Python` | Data cleaning, exploratory data analysis, statistical modeling |
+| **Database** | `SQL` / `MySQL` | Schema design, querying, testing & administration |
+| **API Development** | `Python` / `REST` | Design, implementation, integration, testing & documentation |
+| **Web Development** | `HTML` / `CSS` / `JS` | Building, styling, testing & deploying web interfaces |
+| **Typesetting** | `LaTeX` / `Markdown` | Academic papers, technical reports & clean documentation |
 
 #### Languages
 
@@ -50,8 +58,3 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 ## Featured Projects
 
-| Project | Overview | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **01 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `Python` `PyTorch` `Linux` | [Repo](https://github.com/skt-100/repo-1) · [Demo](https://...) |
-| **02 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `C++` `System Design` `Docker` | [Repo](https://github.com/skt-100/repo-2) |
-| **03 · Project Name** | Concise summary of what it solves and key result or architecture highlight. | `Python` `SQL` `ML` | [Repo](https://github.com/skt-100/repo-3) |
