@@ -30,14 +30,11 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 #### Technical Skills
 
-
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=py,linux,git,mysql,latex&theme=dark&perline=10" alt="Core Stack Icons" />
   </a>
 </p>
-
-#### Technical Skills
 
 | Focus | Primary | Details |
 | :--- | :--- | :--- |
