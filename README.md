@@ -3,7 +3,7 @@
 </div>
 
 <!-- Banner -->
-<img src="./banner.png" alt="Sofyan Tarawneh - AI & Data Science Banner" width="100%" />
+<img src="./Assets/banner.png" alt="Sofyan Tarawneh - AI & Data Science Banner" width="100%" />
 
 <br />
 
@@ -56,23 +56,18 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 ## Featured Projects
 
-### Smart IT Faculty — Mutah University Portal
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/smart-it-portal-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/smart-it-portal-light.png">
-    <img src="assets/smart-it-portal-dark.png" width="100%" alt="Smart IT Faculty — Mutah University Portal" />
+    <source media="(prefers-color-scheme: dark)" srcset="Assets/smart-it-portal-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="Assets/smart-it-portal-light.png">
+    <img src="Assets/smart-it-portal-dark.png" width="100%" alt="Smart IT Faculty — Mutah University Portal" />
   </picture>
 </p>
 
-> Full-stack academic management web portal for the Faculty of Information Technology at Mutah University with dedicated student and instructor portals, AI chatbot assistance, and automated email notifications.
+### Smart IT Faculty — Mutah University Portal
 
-* **Portals & Workflows:** Student & Instructor portals + standalone notification service (`port 5001`)
-* **Database Schema:** 11 MySQL tables (`students`, `instructors`, `courses`, `sections`, `enrollments`, `attendance`, `grades`, `registration_requests`, `private_notification`, `honor_board`, `student_records`)
-* **Notification Engine:** 4 update types (`Time`, `Room`, `Instructor`, `Day`) via Gmail SMTP with logs in `private_notification`
+Full-stack academic management web portal for Mutah University's IT Faculty with student and instructor portals, an AI chatbot, and automated email notifications.
 
-**Stack:** `Python` `Flask` `MySQL 8` `HTML5` `CSS3` `JavaScript` · [View Repository ↗](https://github.com/skt-100/Smart_University)
+`Python` `Flask` `MySQL` `JavaScript` · [Repository ↗](https://github.com/skt-100/Smart_University)
 
 ---
-
