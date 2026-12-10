@@ -41,7 +41,7 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 
 | Focus | Primary | Details |
 | :--- | :--- | :--- |
-| **Problem Solving** | [`Python` ↗](https://github.com/skt-100/leetcode_solutions) | Problem analysis, algorithm design, implementation, testing |
+| **Problem Solving** | [`Python` ↗](https://github.com/skt-100/leetcode-solutions) | Problem analysis, algorithm design, implementation, testing |
 | **Operating System** | [`Linux` ↗](https://github.com/skt-100/dotfiles) | Bash shell, Git, system administration & troubleshooting |
 | **Artificial Intelligence** | [`Python` ↗](https://github.com/skt-100/Smart_University) | Machine learning, deep learning, natural language processing |
 | **Data Science** | [`Python` ↗](https://github.com/skt-100/data-science-repo) | Data cleaning, exploratory data analysis, statistical modeling |
