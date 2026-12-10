@@ -2,6 +2,17 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=58A6FF&center=true&vCenter=true&width=720&lines=Do+one+thing+and+do+it+well+(Unix+Philosophy);Keep+It+Simple%2C+Stupid+(KISS);Clean+code.+Measurable+models.+Arch+Linux." alt="Typing SVG" />
 </div>
 
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](رابط_حسابك)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:بريدك@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](رابط_كاجل_ان_وجد)
+![OS](https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
+![Location](https://img.shields.io/badge/Location-Jordan-238636?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Open%20to%20Work-8957e5?style=flat-square)
+
+</div>
+
 ### About
 
 Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong interest in algorithms, Python, and clean software workflows. Influenced by the Unix philosophy, I enjoy solving problems step by step, building practical tools, and keeping systems simple and maintainable.
@@ -32,13 +43,3 @@ Hello! I'm **Sofyan Tarawneh**, a Data Science and AI graduate with a strong int
 | **Arabic** | `Native` | Full fluency in spoken and written communication |
 | **English** | `Technical / Academic` | Reading documentation, papers, writing & technical communication |
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](رابط_حسابك)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:بريدك@gmail.com)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](رابط_كاجل_ان_وجد)
-![OS](https://img.shields.io/badge/OS-Arch%20Linux-1793D1?style=flat-square&logo=arch-linux&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Jordan-238636?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Open%20to%20Work-8957e5?style=flat-square)
-
-</div>
